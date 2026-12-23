@@ -12,17 +12,17 @@ reach me.
 
 - It's one hand-written page: `index.html`, `assets/style.css` and
   `assets/main.js`. No framework, no build step, and no trackers or cookies.
-- There's two themes, the default light one and a "Cyberdeck" mode. You can
-  switch with the button in the header and it remembers your choice
-  (`localStorage`).
-- A few small touches like scroll reveal, a count-up on the hero numbers and a
-  live preview of the Cyberdeck wallpaper on desktop. All of them turn off if
-  you have reduced motion on.
+- The page itself is plain black and white, the color comes from each project's
+  own panel.
+- Longer explanations sit behind "More details", and those open without
+  JavaScript too.
+- The Beacon demo loads and plays only when you scroll to it. It stays a still
+  picture if you have reduced motion on.
 - Images load at the size they're shown (`srcset`), and the full-size version
   is one click away.
 - It has a social preview card, structured data, a sitemap and a matching 404
   page.
-- I checked it with axe-core in both themes (no WCAG 2 A/AA issues) and at
+- I checked it with axe-core (no WCAG 2 A/AA issues) and at
   phone width (no sideways scrolling).
 
 ## Run it locally
