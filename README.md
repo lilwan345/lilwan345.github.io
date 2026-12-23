@@ -4,7 +4,9 @@ This is my portfolio: **[lilwan345.github.io](https://lilwan345.github.io)**
 
 It has my case studies (Knovus.ai, Amazon revenue analytics, the Olist
 marketplace risk project and a Text-to-SQL agent), the side projects I've
-shipped (Beacon, tinytools, Cyberdeck), plus my experience and how to reach me.
+shipped (Beacon, Tommy's Roster, AI Purity Test, tinytools, Cyberdeck), what I'm
+building now (Lowball, Walkout, Bill Checkup), plus my experience and how to
+reach me.
 
 ## How it's built
 

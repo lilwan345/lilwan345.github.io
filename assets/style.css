@@ -483,6 +483,8 @@ a { color: inherit; }
 
 .product-text { padding-top: 1.5rem; }
 
+.section-note { max-width: 44rem; margin-top: 3rem; color: var(--muted); }
+
 .product-text p { color: var(--muted); font-size: .95rem; }
 
 .product-text .feature-links { margin-top: 1.3rem; }
